@@ -9,11 +9,11 @@ public:
 	Human(const char* n, const char* s, int a);
 	~Human();
 	void init();
-	void print() const;
+	void print();
 	
 	char* getName();
 	char* getSurname();
-	int getAge() const;
+	int getAge();
 
 	void setName(const char* n);
 	void setSurname(const char* s);
